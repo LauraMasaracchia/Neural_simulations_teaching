@@ -1,0 +1,1 @@
+This repository contains the exercises used for teaching simulations of neural systems in the Basic Neuroscience Course within the Neuroscience and Neuroimaging Master's Program at Sino-Danish Center for Education (October 2022, 2023 and 2024).
